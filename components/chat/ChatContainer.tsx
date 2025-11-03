@@ -334,7 +334,7 @@ export function ChatContainer({ initialConversation, initialMessages = [] }: Cha
 
       {/* Desktop Sidebar */}
       {mounted && isDesktop && (
-        <div className={`hidden lg:block transition-all duration-200 ${desktopCollapsed ? 'lg:w-0 overflow-hidden' : 'lg:w-64'}`}>
+        <div className={`hidden lg:block transition-all duration-200 shrink-0 ${desktopCollapsed ? 'lg:w-0 overflow-hidden' : 'lg:w-auto'}`}>
           <Sidebar
             conversations={conversations}
             selectedConversationId={selectedConversationId}
