@@ -1,4 +1,4 @@
-# Galaxy.ai ChatGPT Clone
+# ChatGPT Clone
 
 A pixel-perfect ChatGPT clone built with Next.js, TypeScript, and modern web technologies for the Galaxy.ai internship assignment.
 
